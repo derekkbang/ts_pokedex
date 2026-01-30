@@ -1,0 +1,8 @@
+// repl.js actually refers to repl.ts
+import { startREPL } from "./repl.js";
+import { initState } from "./state.js";
+function main() {
+    let replState = initState();
+    startREPL(replState);
+}
+main();

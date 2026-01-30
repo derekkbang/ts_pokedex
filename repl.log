@@ -1,0 +1,29 @@
+
+> pokedex@1.0.0 dev
+> npx tsc && node dist/main.js
+
+Pokedex > Throwing a Pokeball at starly...
+- Caught a starly!
+Pokedex > Throwing a Pokeball at bidoof...
+- Caught a bidoof!
+Pokedex > Throwing a Pokeball at squirtle...
+- Oh no! squirtle broke out!
+Pokedex > Throwing a Pokeball at squirtle...
+- Caught a squirtle!
+Pokedex > Name: squirtle
+Height: 5
+Weight: 90
+Stats:
+   -hp: 44
+   -attack: 48
+   -defense: 65
+   -special-attack: 50
+   -special-defense: 64
+   -speed: 43
+Types:
+   - water
+Pokedex > Your Pokedex:
+   - starly
+   - bidoof
+   - squirtle
+Pokedex > Closing the Pokedex... Goodbye!
